@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Serveur Sécurité - Monitoring</title>
+        <link rel="stylesheet" type="text/css" href="style.css"/>
+    </head>
+
+    <body>
+        <div class="header">
+            <img src="Images/logo.jpg" alt="Logo" width="100"/>
+            <h1>Serveur Sécurité - Monitoring</h1>
+        </div>
+        <article>
+        <h2>Alertes de sécurité</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Date</th>
+                    <th>IP Source</th>
+                    <th>Type</th>
+                    <th>Sécurité</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>001</td>
+                    <td>03/05/2026</td>
+                    <td>192.168.1.10</td>
+                    <td>Intrusion</td>
+                    <td>Elevée</td>
+                </tr>
+                <tr>
+                    <td>002</td>
+                    <td>03/05/2026</td>
+                    <td>10.0.0.5</td>
+                    <td>Scan de port</td>
+                    <td>Moyenne</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Ajouter une règle</h2>
+        <form method="GET">
+            <label for="port">Port :</label>
+            <input type="text" name="port" id="port"></br>
+            <label for="ip_source">Ip Source :</label>
+            <input type="text" name="ip_source" id="ip_source"></br>
+            <label for="type">Type :</label>
+            <select name="type" id="type">
+                <option>Intrusion</option>
+                <option>Scan de port</option>
+            </select>
+            </br>
+            <label for="severite">Sévérité :</label>
+            <select name="type" id="type">
+                <option>Faible</option>
+                <option>Moyenne</option>
+                <option>Elévée</option>
+            </select>
+            </br>
+            <p>Action :</p>
+            <div>
+                <input type="radio" id="action1" name="action" value="autoriser"/>
+                <label for="action1">Autoriser</label>
+                <input type="radio" id="action2" name="action" value="bloquer"/>
+                <label for="action2">Bloquer</label></br>
+            </div>
+            <input type="submit" value="Ajouter" id="boutton"/>
+            
+        </form>
+        </article>
+        <article>
+        <h2>Veille sécurité</h2>
+        <h3>Nouvelle faille détecté</h3>
+        <p>Une vulnérabilité critique a été identifiée sur certains serveurs web.</p>
+        <a href="">Lire le rapport</a>
+
+        <h3>Mise à jour de sécurité</h3>
+        <p>Un correctif important est disponible pour les systèmes linux.</p>
+        <a href="">Voir les détails</a>
+        </article>
+    </body>
+</html>

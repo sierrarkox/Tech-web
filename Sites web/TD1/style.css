@@ -1,0 +1,42 @@
+body{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 50px;
+    padding: 20px;
+    background-color:blueviolet;
+}
+
+.header{
+    display: flex;
+    padding: 20px;
+    gap:30px;
+    background-color: red;
+    color: aquamarine;
+}
+
+table{
+    
+    border-style: groove;
+    border-color: aquamarine;
+    border-radius: 5px;
+    width: 100%;
+}
+
+table th{
+    background-color:brown;
+    color: aliceblue;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+table td{
+    background-color: aliceblue;
+    color: cadetblue;
+}
+
+form button{
+    background-color: yellow;
+    color:blue;
+}
+
+h1{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
